@@ -1,0 +1,2 @@
+# Curallink
+CuraLink is an AI-powered platform designed to connect patients, and researchers by simplifying the discovery of clinical trials, medical publications, and health experts.
